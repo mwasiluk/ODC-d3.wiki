@@ -9,5 +9,5 @@ You can also install charts-d3.js with bower:
 
     bower install charts-d3 --save
 
-D3.js will be downloaded automatically to your 'bower_components' directory (as dependency). 
+D3.js will be downloaded automatically to your 'bower_components' directory (as a dependency). 
 
