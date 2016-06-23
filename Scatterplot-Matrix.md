@@ -37,3 +37,6 @@ Configuration object properties:
   * right - default: 30 
   * top - default: 30 
   * bottom - default: 30 
+
+
+# Data format
