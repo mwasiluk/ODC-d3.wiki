@@ -1,8 +1,8 @@
 # Installation
 
 Download [d3.js](d3js.org). This is the only required dependency.  
-Add charts-d3.min.js and charts-d3.min.css from 'dist' folder to your document.  
-charts-d3.min.js must be placed after d3.js.
+Include charts-d3.min.js and charts-d3.min.css from 'dist' folder in your document.  
+charts-d3.min.js must be included after d3.js.
 
 ## Bower
 You can also install charts-d3.js with bower:
