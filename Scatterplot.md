@@ -20,3 +20,19 @@ The **D3ScatterPlot** function takes 3 parameters:
 1. selector for plot placeholder element - d3.select compatible (string or node) 
 2. data to plot
 3. optional config object
+
+Configuration object properties:
+
+* **width** - svg width (default: computed to fill parent container)
+* **height** - svh height (default: computed to fill parent container)
+* **margin** - object containing plot margins:
+  * **left** - default: 50 
+  * **right** - default: 30 
+  * **top** - default: 30 
+  * **bottom** - default: 30 
+* **dot** - point dot configuration object:
+  * **radius** - number, default: 2
+  * **color** - css color string or function returning color's value for color scale
+  * **d3ColorCategory** - d3 color scale name, default: category10
+
+# Data format
