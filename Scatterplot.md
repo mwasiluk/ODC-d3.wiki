@@ -34,5 +34,23 @@ Configuration object properties:
   * **radius** - number, default: 2
   * **color** - css color string or function returning color's value for color scale
   * **d3ColorCategory** - d3 color scale name, default: category10
+* **x** - X axis configuration object:
+  * **label** - axis label, default: 'X'
+  * **scale** - axis scale, default: 'linear'
+  * **value** - X value accessor function, may be used to override default accessor:
+```javascript
+      function (datum) {
+         return datum[0];
+      }
+```
+* **y** - Y axis configuration object:
+  * **label** - axis label, default: 'Y'
+  * **scale** - axis scale, default: 'linear'
+  * **value** - Y value accessor function, may be used to override default accessor:
+```javascript
+      function (datum) {
+         return datum[1];
+      }
+```
 
 # Data format
