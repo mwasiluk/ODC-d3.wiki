@@ -1,6 +1,6 @@
 # Sample usage
 
-Scatterplot matrix is created using a D3ScatterPlotMatrix function:
+Scatterplot matrix is created using a **D3ScatterPlotMatrix** function:
 ```javascript
 
 var placeholderSelector = "#scatterplot";
