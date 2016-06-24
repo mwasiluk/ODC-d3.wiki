@@ -25,6 +25,8 @@ Configuration object properties:
 
 * **width** - svg width (default: computed to fill parent container)
 * **height** - svh height (default: computed to fill parent container)
+* **guides** - show axis guides, boolean (default: false)
+* **tooltip** - show tooltip on dot hover, boolean (default: true)
 * **margin** - object containing plot margins:
   * **left** - default: 50 
   * **right** - default: 30 
