@@ -1,6 +1,6 @@
 # Sample usage
 
-Scatterplot is created with a **D3ScatterPlot** function:
+Scatterplot is created with a **ODCD3.ScatterPlot** function:
 ```javascript
 
 var placeholderSelector = "#scatterplot";
@@ -9,13 +9,13 @@ var config = { //optional config object
     ...
 };
 
-var plot = new D3ScatterPlot(placeholderSelector, data, config);  
+var plot = new ODCD3.ScatterPlot(placeholderSelector, data, config);  
 
 ```
 
 #Configuration
 
-The **D3ScatterPlot** function takes 3 parameters:
+The **ODCD3.ScatterPlot** function takes 3 parameters:
 
 1. selector for plot placeholder element - d3.select compatible (string or node) 
 2. data to plot
