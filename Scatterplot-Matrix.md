@@ -55,3 +55,19 @@ Configuration object properties:
   * **d3ColorCategory** - d3 color scale name, default: category10
 
 # Data format
+Array of arrays or objects, e.g.:
+```javascript
+var data = [
+    [1, 2, 1],
+    [2, 3, 2],
+    [3, 4, 1]
+];
+```
+or
+```javascript
+var data = [
+    {a: 1, b: 2, c: 1},
+    {a: 2, b: 3, c: 2},
+    {a: 3, b: 4, c: 1},
+];
+```
