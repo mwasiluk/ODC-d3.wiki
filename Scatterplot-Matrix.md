@@ -1,6 +1,6 @@
 # Sample usage
 
-Scatterplot matrix is created using a **D3ScatterPlotMatrix** function:
+Scatterplot matrix is created using a **ODCD3.ScatterPlotMatrix** function:
 ```javascript
 
 var placeholderSelector = "#scatterplot";
@@ -11,13 +11,13 @@ var config = { //optional config object
     ...
 };
 
-var plot = new D3ScatterPlotMatrix(placeholderSelector, data, config);  
+var plot = new ODCD3.ScatterPlotMatrix(placeholderSelector, data, config);  
 
 ```
 
 #Configuration
 
-The D3ScatterPlotMatrix function takes 3 parameters:
+The ODCD3.ScatterPlotMatrix function takes 3 parameters:
 
 1. selector for plot placeholder element - d3.select compatible (string or node) 
 2. data to plot (array of arrays or objects)
