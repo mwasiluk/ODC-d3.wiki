@@ -18,7 +18,7 @@ var plot = new ODCD3.CorrelationMatrix(placeholderSelector, data, config);
 
 #Configuration
 
-The ODCD3.ScatterPlotMatrix function takes 3 parameters:
+The ODCD3.CorrelationMatrix function takes 3 parameters:
 
 1. selector for plot placeholder element - d3.select compatible (string or node) 
 2. data to plot (array of arrays or objects)
