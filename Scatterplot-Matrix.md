@@ -1,3 +1,6 @@
+#Demo
+[Online demo](https://mwasiluk.github.io/ODC-d3/scatterplot-matrix)
+
 # Sample usage
 
 Scatterplot matrix is created using a **ODCD3.ScatterPlotMatrix** function:
