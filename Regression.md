@@ -24,7 +24,7 @@ The **ODCD3.Regression** function extends [[ODCD3.ScatterPlot|ScatterPlot]] and 
 2. data to plot
 3. optional config object
 
-Configuration object properties not inherited from ScatterPlot:
+Configuration object properties added to base ScatterPlot configuration:
 * **mainRegression** - show regression for all data, boolean (default: true)
 * **groupRegression** - show regression for available groups, boolean (default: true)
 * **margin** - object containing confidence area configuration:
