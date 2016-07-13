@@ -3,7 +3,7 @@
 
 # Sample usage
 
-Scatterplot matrix is created using a **ODCD3.ScatterPlotMatrix** function:
+Scatterplot matrix is created using an **ODCD3.ScatterPlotMatrix** function:
 ```javascript
 
 var placeholderSelector = "#scatterplot";
