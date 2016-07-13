@@ -3,7 +3,7 @@
 
 # Sample usage
 
-Scatterplot with **regression lines** and confidence intervals is created with a **ODCD3.Regression** function:
+Scatterplot with **regression lines** and confidence intervals is created with an **ODCD3.Regression** function:
 ```javascript
 
 var placeholderSelector = "#plot";
