@@ -27,7 +27,7 @@ The **ODCD3.Regression** function extends [[ODCD3.ScatterPlot|ScatterPlot]] and 
 Configuration object properties added to base ScatterPlot configuration:
 * **mainRegression** - show regression for all data, boolean (default: true)
 * **groupRegression** - show regression for available groups, boolean (default: true)
-* **margin** - object containing confidence area configuration:
+* **confidence** - object containing confidence area configuration:
   * **level** - confidence level,  default: 0.95
   * **criticalValue** - function used to compute critical value, may be used to override default function:
 ```javascript
