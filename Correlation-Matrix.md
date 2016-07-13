@@ -3,7 +3,7 @@
 
 # Sample usage
 
-Correlation matrix is created using a **ODCD3.CorrelationMatrix** function:
+Correlation matrix is created using an **ODCD3.CorrelationMatrix** function:
 ```javascript
 
 var placeholderSelector = "#plot";
