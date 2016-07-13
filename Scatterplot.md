@@ -3,7 +3,7 @@
 
 # Sample usage
 
-Scatterplot is created with a **ODCD3.ScatterPlot** function:
+Scatterplot is created with an **ODCD3.ScatterPlot** function:
 ```javascript
 
 var placeholderSelector = "#scatterplot";
