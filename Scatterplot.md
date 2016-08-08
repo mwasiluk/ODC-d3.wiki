@@ -39,6 +39,11 @@ Configuration object properties:
   * **radius** - number, default: 2
   * **color** - css color string or function returning color's value for color scale
   * **d3ColorCategory** - d3 color scale name, default: category10
+* **showLegend** - show legend, boolean (default: true)
+* **legend** - legend configuration object:
+  * **width** - number, default: 80
+  * **margin** - number, default: 10
+  * **shapeWidth** - number, default: 20
 * **x** - X axis configuration object:
   * **label** - axis label, default: 'X'
   * **scale** - axis scale, default: 'linear'
