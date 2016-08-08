@@ -30,11 +30,13 @@ The ODCD3.CorrelationMatrix function takes 3 parameters:
 Configuration object properties:
 * **width** - svg width (default: computed using cell size and margins)
 * **tooltip** - show tooltip on dot hover, boolean (default: true)
+* **legend** - show legend, boolean (default: true)
+* **highlightLabels** - highlight labels on cell hover, boolean (default: true)
 * **margin** - object containing plot margins:
-  * **left** - default: 30 
-  * **right** - default: 30 
+  * **left** - default: 60
+  * **right** - default: 50
   * **top** - default: 30 
-  * **bottom** - default: 30 
+  * **bottom** - default: 60
 * **variables** - plot variables configuration object:
   * **labels** - array of variable labels (for the diagonal of the plot)
   * **keys** - optional array of variable keys in datum (object properties / array indices), used for selecting plot variables
@@ -46,7 +48,20 @@ Configuration object properties:
 ```
 * **cell** - object containing plot cell configuration:
   * **shape** - shape, available values: rect, circle, ellipse
-  * **size** - cell size
+  * **size** - cell size, default: undefined (cell size is computed),
+  * **sizeMin** - min computed cell size, default: 5,
+  * **sizeMax** - max computed cell size, default: 250,
+  * **padding** - padding between cells, default: 1
+
+#Attached scatter plot
+You can attach a scatterplot shown after clicking the correlation matrix cell using an **attachScatterPlot** function, eg:
+```javascript
+plot.attachScatterPlot("#scatterplot")
+```
+The **attachScatterPlot** function takes 2 parameters:
+
+1. selector for scatterplot container element
+2. scatterplot configuration object (optional)
 
 # Data format
 Array of arrays or objects, e.g.:
