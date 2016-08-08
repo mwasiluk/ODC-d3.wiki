@@ -35,6 +35,11 @@ Configuration object properties:
 * **guides** - show axis guides, boolean (default: true)
 * **tooltip** - show tooltip on dot hover, boolean (default: true)
 * **ticks** - ticks number, (default: computed using cell size)
+* **showLegend** - show legend, boolean (default: true)
+* **legend** - legend configuration object:
+  * **width** - number, default: 80
+  * **margin** - number, default: 10
+  * **shapeWidth** - number, default: 20
 * **margin** - object containing plot margins:
   * **left** - default: 30 
   * **right** - default: 30 
