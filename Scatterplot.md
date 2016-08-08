@@ -39,44 +39,54 @@ Configuration object properties:
   * **radius** - number, default: 2
   * **color** - css color string or function returning color's value for color scale
   * **d3ColorCategory** - d3 color scale name, default: category10
-* **showLegend** - show legend, boolean (default: true)
-* **legend** - legend configuration object:
-  * **width** - number, default: 80
-  * **margin** - number, default: 10
-  * **shapeWidth** - number, default: 20
+
 * **x** - X axis configuration object:
   * **label** - axis label, default: 'X'
   * **scale** - axis scale, default: 'linear'
+  * **key** - object property name or array index with X axis value, default: 0
   * **value** - X value accessor function, may be used to override default accessor:
 ```javascript
-      function (datum) {
-         return datum[0];
+      function (datum, key) {
+         return datum[key];
       }
 ```
 * **y** - Y axis configuration object:
   * **label** - axis label, default: 'Y'
   * **scale** - axis scale, default: 'linear'
+  * **key** - object property name or array index with Y axis value, default: 1
   * **value** - Y value accessor function, may be used to override default accessor:
 ```javascript
-      function (datum) {
-         return datum[1];
+      function (datum, key) {
+         return datum[key];
       }
 ```
+* **groups** - groups configuration object:
+  * **key** - object property name or array index with grouping variable, default: 2
+  * **value** - grouping value accessor, may be used to override default accessor:
+```javascript
+      function(d, key) { return d[key] }
+```
+* **showLegend** - show legend, boolean (default: true)
+* **legend** - legend configuration object:
+  * **width** - number, default: 80
+  * **margin** - number, default: 10
+  * **shapeWidth** - number, default: 20
+* **transition** - use transition, boolean (default: true)
 
 # Data format
 Array of arrays or objects, e.g.:
 ```javascript
 var data = [
-    [1, 2, 1],
-    [2, 3, 2],
-    [3, 4, 1]
+    [1, 2, 'dog'],
+    [2, 3, 'cat'],
+    [3, 4, 'dog']
 ];
 ```
 or
 ```javascript
 var data = [
-    {a: 1, b: 2, c: 1},
-    {a: 2, b: 3, c: 2},
-    {a: 3, b: 4, c: 1},
+    {a: 1, b: 2, species: 'dog'},
+    {a: 2, b: 3, species: 'cat'},
+    {a: 3, b: 4, species: 'dog'},
 ];
 ```
