@@ -33,8 +33,13 @@ Configuration object properties:
   * **left** - default: 60
   * **right** - default: 50
   * **top** - default: 30 
-  * **bottom** - default: 60
-
+  * **bottom** - default: 80
+* **cell** - object containing plot cell configuration:
+  * **width** - cell width, default: undefined (cell width is computed),
+  * **height** - cell height, default: undefined (cell height is computed),
+  * **sizeMin** - min computed cell size (width and height), default: 15,
+  * **sizeMax** - max computed cell size (width and height), default: 250,
+  * **padding** - padding between cells, default: 0
 
 # Data format
 Array of arrays or objects, e.g.:
