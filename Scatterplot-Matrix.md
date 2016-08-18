@@ -33,7 +33,7 @@ Configuration object properties:
 * **width** - svg width (default: computed using cell size and margins)
 * **brush** - enable brushing, boolean (default: true)
 * **guides** - show axis guides, boolean (default: true)
-* **tooltip** - show tooltip on dot hover, boolean (default: true)
+* **showTooltip** - show tooltip on dot hover, boolean (default: true)
 * **ticks** - ticks number, (default: computed using cell size)
 * **showLegend** - show legend, boolean (default: true)
 * **legend** - legend configuration object:
