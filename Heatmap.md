@@ -49,6 +49,14 @@ Configuration object properties:
 ```javascript
       value: d => d[this.y.key]
 ```
+* **z** - Z (color) axis configuration object:
+  * **key** - object property name or array index with axis value, default: 2
+  * **decimalPlaces** - displayed value decimal places, default: undefined (original data format)
+  * **formatter** - displayed value formatter function, may be used to override default,
+  * **value** - value accessor function, may be used to override default accessor ('this' is set to the configuration object):
+```javascript
+      value: d => d[this.z.key]
+```
 * **cell** - object containing plot cell configuration:
   * **width** - cell width, default: undefined (cell width is computed),
   * **height** - cell height, default: undefined (cell height is computed),
