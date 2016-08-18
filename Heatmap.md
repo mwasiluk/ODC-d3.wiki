@@ -27,6 +27,28 @@ The ODCD3.Heatmap function takes 3 parameters:
 Configuration object properties:
 * **width** - svg width (default: computed using cell width and margins)
 * **height** - svg height (default: computed using cell height and margins)
+* **x** - X axis configuration object:
+  * **title** - axis title, default: ''
+  * **key** - object property name or array index with X axis value, default: 0
+  * **rotateLabels** - rotate labels by -45 degrees, default: true,
+  * **sortLabels** - default: false,
+  * **groups** - grouping configuration object, described in a paragraph below,
+  * **formatter** - optional custom tick label formatter function,
+  * **value** - X value accessor function, may be used to override default accessor ('this' is set to the configuration object):
+```javascript
+      value: d => d[this.x.key]
+```
+* **y** - Y axis configuration object:
+  * **title** - axis title, default: ''
+  * **key** - object property name or array index with Y axis value, default: 1
+  * **rotateLabels** - rotate labels by -45 degrees, default: true,
+  * **sortLabels** - default: false,
+  * **groups** - grouping configuration object, described in a paragraph below,
+  * **formatter** - optional custom tick label formatter function,
+  * **value** - Y value accessor function, may be used to override default accessor ('this' is set to the configuration object):
+```javascript
+      value: d => d[this.y.key]
+```
 * **cell** - object containing plot cell configuration:
   * **width** - cell width, default: undefined (cell width is computed),
   * **height** - cell height, default: undefined (cell height is computed),
