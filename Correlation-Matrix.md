@@ -29,7 +29,7 @@ The ODCD3.CorrelationMatrix function takes 3 parameters:
 
 Configuration object properties:
 * **width** - svg width (default: computed using cell size and margins)
-* **tooltip** - show tooltip on dot hover, boolean (default: true)
+* **showTooltip** - show tooltip on dot hover, boolean (default: true)
 * **legend** - show legend, boolean (default: true)
 * **highlightLabels** - highlight labels on cell hover, boolean (default: true)
 * **margin** - object containing plot margins:
