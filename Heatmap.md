@@ -25,15 +25,8 @@ The ODCD3.Heatmap function takes 3 parameters:
 3. optional config object
 
 Configuration object properties:
-* **width** - svg width (default: computed using cell size and margins)
-* **showTooltip** - show tooltip on dot hover, boolean (default: true)
-* **showLegend** - show legend, boolean (default: true)
-* **highlightLabels** - highlight labels on cell hover, boolean (default: true)
-* **margin** - object containing plot margins:
-  * **left** - default: 60
-  * **right** - default: 50
-  * **top** - default: 30 
-  * **bottom** - default: 80
+* **width** - svg width (default: computed using cell width and margins)
+* **height** - svg height (default: computed using cell height and margins)
 * **cell** - object containing plot cell configuration:
   * **width** - cell width, default: undefined (cell width is computed),
   * **height** - cell height, default: undefined (cell height is computed),
@@ -44,6 +37,14 @@ Configuration object properties:
   * **noDataColor** - cell color if there is no data available, default: white
   * **scale** - scale, default: linear,
   * **range** - color range, default: ["darkblue", "lightskyblue", "orange", "crimson", "darkred"],
+* **showTooltip** - show tooltip on dot hover, boolean (default: true)
+* **showLegend** - show legend, boolean (default: true)
+* **highlightLabels** - highlight labels on cell hover, boolean (default: true)
+* **margin** - object containing plot margins:
+  * **left** - default: 60
+  * **right** - default: 50
+  * **top** - default: 30 
+  * **bottom** - default: 80
 * **legend** - legend configuration object:
   * **width** - legend width, default: 30
   * **decimalPlaces** - tick value decimal places, default: undefined (original data format)
@@ -51,6 +52,8 @@ Configuration object properties:
 ```javascript
       v => this.legend.decimalPlaces === undefined ? v : Number(v).toFixed(this.legend.decimalPlaces)
 ```
+
+#Grouping data
 
 # Data format
 Array of arrays or objects, e.g.:
