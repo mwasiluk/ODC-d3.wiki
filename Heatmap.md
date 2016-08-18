@@ -40,6 +40,17 @@ Configuration object properties:
   * **sizeMin** - min computed cell size (width and height), default: 15,
   * **sizeMax** - max computed cell size (width and height), default: 250,
   * **padding** - padding between cells, default: 0
+* **color** - object containing cell color configuration:
+  * **noDataColor** - cell color if there is no data available, default: white
+  * **scale** - scale, default: linear,
+  * **range** - color range, default: ["darkblue", "lightskyblue", "orange", "crimson", "darkred"],
+* **legend** - legend configuration object:
+  * **width** - legend width, default: 30
+  * **decimalPlaces** - tick value decimal places, default: undefined (original data format)
+  * **formatter** - tick value formatter function, may be used to override default ('this' is set to the configuration object): 
+```javascript
+      v => this.legend.decimalPlaces === undefined ? v : Number(v).toFixed(this.legend.decimalPlaces)
+```
 
 # Data format
 Array of arrays or objects, e.g.:
