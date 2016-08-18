@@ -12,7 +12,7 @@ var config = { //optional config object
     ...
 };
 
-var plot = new ODCD3.CorrelationMatrix(placeholderSelector, data, config);  
+var plot = new ODCD3.Heatmap(placeholderSelector, data, config);  
 
 ```
 
