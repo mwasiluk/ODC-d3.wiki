@@ -18,8 +18,10 @@ var plot = new ODCD3.HeatmapTimeSeries(placeholderSelector, data, config);
 
 #Configuration
 
-The ODCD3.HeatmapTimeSeries function takes 3 parameters:
+The **ODCD3.HeatmapTimeSeries** function extends [[ODCD3.Heatmap|Heatmap]] and  takes 3 parameters:
 
 1. selector for plot placeholder element - d3.select compatible (string or node) 
 2. data to plot (array of arrays / objects)
 3. optional config object
+
+TODO
