@@ -57,10 +57,9 @@ Configuration object properties:
 * **groups** - groups configuration object:
   * **key** - object property name or array index with grouping variable
   * **includeInPlot** - include group as variable in plot, boolean (default: false)
-* **dot** - point dot configuration object:
-  * **radius** - number, default: 2
-  * **color** - css color string or function returning color's value for color scale
-  * **d3ColorCategory** - d3 color scale name, default: category10
+* **dotRadius** - point dot radius, default: 2
+* **color** - css color string or function returning color's value for color scale
+* **d3ColorCategory** - d3 color scale name, default: category10
 
 # Data format
 Array of arrays or objects, e.g.:
