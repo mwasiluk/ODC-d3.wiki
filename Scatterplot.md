@@ -35,11 +35,9 @@ Configuration object properties:
   * **right** - default: 30 
   * **top** - default: 30 
   * **bottom** - default: 30 
-* **dot** - point dot configuration object:
-  * **radius** - number, default: 2
-  * **color** - css color string or function returning color's value for color scale
-  * **d3ColorCategory** - d3 color scale name, default: category10
-
+* **dotRadius** - point dot radius, default: 2
+* **color** - css color string or function returning color's value for color scale
+* **d3ColorCategory** - d3 color scale name, default: category10
 * **x** - X axis configuration object:
   * **label** - axis label, default: 'X'
   * **scale** - axis scale, default: 'linear'
