@@ -1,3 +1,5 @@
+Scatterplot with **regression lines** and confidence intervals. Extends  [ScatterPlot](Scatterplot)
+
 #Demo
 [Online demo](https://mwasiluk.github.io/ODC-d3/regression)
 
@@ -30,6 +32,6 @@ Configuration object properties added to base ScatterPlot configuration:
 * **confidence** - object containing confidence area configuration:
   * **level** - confidence level,  default: 0.95
   * **criticalValue** - function used to compute critical value, may be used to override default function:
-```javascript
-      (degreesOfFreedom, criticalProbability) => StatisticsUtils.tValue(degreesOfFreedom, criticalProbability)
-```
+    ```javascript
+     (degreesOfFreedom, criticalProbability) => StatisticsUtils.tValue(degreesOfFreedom, criticalProbability)
+    ```
