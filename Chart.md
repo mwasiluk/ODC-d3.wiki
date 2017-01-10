@@ -1,5 +1,3 @@
-#Chart
-
 Base class for all charts in the ODC-D3 library.
 
 #Configuration
