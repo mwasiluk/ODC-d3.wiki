@@ -1,3 +1,5 @@
+Heatmap for time series extends [Heatmap](Heatmap).
+
 #Demo
 [Online demo](https://mwasiluk.github.io/ODC-d3/heatmap-timeseries)
 

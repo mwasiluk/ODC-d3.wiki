@@ -1,3 +1,5 @@
+Heatmap extends [Chart](Chart).
+
 #Demo
 [Online demo](https://mwasiluk.github.io/ODC-d3/heatmap)
 
@@ -24,7 +26,7 @@ The ODCD3.Heatmap function takes 3 parameters:
 2. data to plot (array of arrays / objects)
 3. optional config object
 
-Configuration object properties:
+Configuration object properties (not inherited from base Chart configuration):
 * **width** - svg width (default: computed using cell width and margins)
 * **height** - svg height (default: computed using cell height and margins)
 * **x** - X axis configuration object:
