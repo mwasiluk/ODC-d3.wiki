@@ -1,3 +1,5 @@
+Correlation matrix extends [Chart](Chart).
+
 #Demo
 [Online demo](https://mwasiluk.github.io/ODC-d3/correlation-matrix)
 
@@ -27,10 +29,9 @@ The ODCD3.CorrelationMatrix function takes 3 parameters:
 2. data to plot (array of arrays or objects)
 3. optional config object
 
-Configuration object properties:
+Configuration object properties (not inherited from base Chart configuration):
 * **width** - svg width (default: computed using cell size and margins)
 * **showTooltip** - show tooltip on dot hover, boolean (default: true)
-* **legend** - show legend, boolean (default: true)
 * **highlightLabels** - highlight labels on cell hover, boolean (default: true)
 * **margin** - object containing plot margins:
   * **left** - default: 60
@@ -47,11 +48,21 @@ Configuration object properties:
       }
 ```
 * **cell** - object containing plot cell configuration:
-  * **shape** - shape, available values: rect, circle, ellipse
+  * **shape** - shape, available values: rect, circle, ellipse; default: ellipse
   * **size** - cell size, default: undefined (cell size is computed),
-  * **sizeMin** - min computed cell size, default: 5,
+  * **sizeMin** - min computed cell size, default: 15,
   * **sizeMax** - max computed cell size, default: 250,
   * **padding** - padding between cells, default: 1
+* **correlation** - object containing correlation configuration:
+  * **scale** - scale, default: 'linear'
+  * **domain** - domain, default: `[-1, -0.75, -0.5, 0, 0.5, 0.75, 1]`,
+  * **range** - range, default: `["darkblue", "blue", "lightskyblue", "white", "orangered", "crimson", "darkred"]`,
+  * **value** - function used to compute correlation, may be used to override default:
+```javascript
+      function (xValues, yValues) {
+         return StatisticsUtils.sampleCorrelation(xValues, yValues);
+      }
+```
 
 #Attached scatter plot
 You can attach a scatterplot shown after clicking the correlation matrix cell using an **attachScatterPlot** function, eg:
