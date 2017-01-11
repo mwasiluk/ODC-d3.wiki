@@ -111,6 +111,15 @@ Grouping configurations object properties:
 Example:
 ```javascript
 {
+      keys: [2, 3],
+      labels: ["Animal species", "Breed"]
+}
+```
+
+or
+
+```javascript
+{
       keys: ["species", "breed"],
       labels: ["Animal species", "Breed"]
 }
