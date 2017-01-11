@@ -79,7 +79,7 @@ Configuration object properties:
     ```
     
 # Data format
-Example data in default format (format may be customized with configuration object):
+Example with data in default format (format may be customized with configuration object):
 ```javascript
 var data = [
                    {
@@ -120,3 +120,4 @@ var data = [
                ]
 ```
 
+![Example](img/box-plot-base-example.PNG)
