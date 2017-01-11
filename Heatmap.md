@@ -111,8 +111,8 @@ Grouping configurations object properties:
 Example:
 ```javascript
 {
-      keys: ["species", "race"],
-      labels: ["Animal species", "Race"]
+      keys: ["species", "breed"],
+      labels: ["Animal species", "Breed"]
 }
 ```
 
@@ -120,16 +120,16 @@ Example:
 Array of arrays or objects, e.g.:
 ```javascript
 var data = [
-    [1, 2, 1],
-    [2, 3, 2],
-    [3, 4, 1]
+    [1, 2, 'dog', 'terrier'],
+    [2, 3, 'cat', 'bengal'],
+    [3, 4, 'dog', 'bulldog']
 ];
 ```
 or
 ```javascript
 var data = [
-    {a: 1, b: 2, c: 1},
-    {a: 2, b: 3, c: 2},
-    {a: 3, b: 4, c: 1},
+    {a: 1, b: 2, species: 'dog', breed: 'terrier'},
+    {a: 2, b: 3, species: 'cat', breed: 'bengal'},
+    {a: 3, b: 4, species: 'dog', breed: 'bulldog'},
 ];
 ```
