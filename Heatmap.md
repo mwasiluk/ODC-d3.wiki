@@ -34,22 +34,32 @@ Configuration object properties (not inherited from base Chart configuration):
   * **key** - object property name or array index with X axis value, default: 0
   * **rotateLabels** - rotate labels by -45 degrees, default: true,
   * **sortLabels** - default: false,
+  * **sortComparator** - comparator function used for sorting labels, default:
+  ```javascript
+  
+        (a, b) => Utils.isNumber(a) ? a - b : a.localeCompare(b)
+  ```
   * **groups** - grouping configuration object, described in a paragraph below,
   * **formatter** - optional custom tick label formatter function,
   * **value** - X value accessor function, may be used to override default accessor ('this' is set to the configuration object):
 ```javascript
-      value: d => d[this.x.key]
+      d => d[this.x.key]
 ```
 * **y** - Y axis configuration object:
   * **title** - axis title, default: ''
   * **key** - object property name or array index with Y axis value, default: 1
   * **rotateLabels** - rotate labels by -45 degrees, default: true,
   * **sortLabels** - default: false,
+  * **sortComparator** - comparator function used for sorting labels, default:
+  ```javascript
+  
+        (a, b) => Utils.isNumber(a) ? a - b : a.localeCompare(b)
+  ```
   * **groups** - grouping configuration object, described in a paragraph below,
   * **formatter** - optional custom tick label formatter function,
   * **value** - Y value accessor function, may be used to override default accessor ('this' is set to the configuration object):
 ```javascript
-      value: d => d[this.y.key]
+       d => d[this.y.key]
 ```
 * **z** - Z (color) axis configuration object:
   * **key** - object property name or array index with axis value, default: 2
@@ -57,7 +67,7 @@ Configuration object properties (not inherited from base Chart configuration):
   * **formatter** - displayed value formatter function, may be used to override default,
   * **value** - value accessor function, may be used to override default accessor ('this' is set to the configuration object):
 ```javascript
-      value: d => d[this.z.key]
+      d => d[this.z.key]
 ```
 * **cell** - object containing plot cell configuration:
   * **width** - cell width, default: undefined (cell width is computed),

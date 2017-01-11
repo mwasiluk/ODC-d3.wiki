@@ -28,10 +28,10 @@ The **ODCD3.HeatmapTimeSeries** function extends [[ODCD3.Heatmap|Heatmap]] and  
 
 Configuration object properties added to base Heatmap configuration:
 * **x** 
-  * **format** - input data d3 time format, default: undefined (guessed based on the x.intervalToFormats config array)
+  * **format** - input data [d3 time format](https://github.com/d3/d3-time-format#locale_format), default: undefined (guessed based on the x.intervalToFormats config array)
   * **displayFormat** - d3 time format for display, default: undefined (same as in x.format option)
   * **fillMissing** - fill missing values (gaps in time axis ticks) using interval and intervalStep options, default: false
-  * **interval** - d3 interval name used to fill missing ticks, default: undefined (guessed based on the x.intervalToFormats config array)
+  * **interval** - [d3 interval](https://github.com/d3/d3-time/blob/master/README.md#intervals) name used to fill missing ticks, default: undefined (guessed based on the x.intervalToFormats config array)
   * **intervalStep** - interval step used to fill missing ticks, default: 1
 * **z** 
   * **fillMissing** - fill missing values with the nearest previous value, default: true
