@@ -34,6 +34,7 @@ Configuration object properties (not inherited from [Chart With Color Groups](Ch
   * **ticks** - ticks number
   * **value** - X value accessor function, may be used to override default accessor:
     ```javascript
+
           function (datum, key) {
              return Utils.isNumber(datum) ? datum : datum[key];
           }
@@ -44,6 +45,7 @@ Configuration object properties (not inherited from [Chart With Color Groups](Ch
   * **scale** - axis scale, default: 'linear'
   * **value** - Y value accessor function, may be used to override default accessor:
     ```javascript
+
           function (datum, key) {
              return Utils.isNumber(datum) ? datum : datum[key];
           }
