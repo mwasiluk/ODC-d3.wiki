@@ -26,7 +26,6 @@ The **ODCD3.BoxPlotBase** function takes 3 parameters:
 Configuration object properties:
 * **minBoxWidth** - minimum box width, default: 35:
 * **maxBoxWidth** - maximum box width, default: 100:
-* **height** - svg height (default: computed using cell height and margins)
 * **x** - X axis configuration object:
     * **title** - axis title, default: ''
     * **guides** - show axis guides, boolean (default: false)
@@ -77,7 +76,9 @@ Configuration object properties:
 
           (d,i)=> d
     ```
-    
+* **color** - css color string or function returning color's value for color scale
+* **d3ColorCategory** - d3 color scale name, default: category10  
+
 # Data format
 Example with data in default format (format may be customized with configuration object):
 ```javascript
