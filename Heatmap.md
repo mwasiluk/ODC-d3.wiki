@@ -97,6 +97,25 @@ Configuration object properties (not inherited from base Chart configuration):
 
 #Grouping data
 
+Grouping configurations object properties:
+  * **keys** - array of grouping variable keys in datum (object properties / array indices)
+  * **labels** - optional array of grouping variable labels
+  * **value** - optional grouping variable value accessor function, may be used to override default accessor:
+    ```javascript
+    
+          function (datum, key) {
+             return datum[key];
+          }
+    ```
+
+Example:
+```javascript
+{
+      keys: ["species", "race"],
+      labels: ["Animal species", "Race"]
+}
+```
+
 # Data format
 Array of arrays or objects, e.g.:
 ```javascript
