@@ -2,7 +2,7 @@ Box Plot extends [Box Plot Base](Box Plot Base) with automatic computation of bo
 
 Supported types of boxplots:
 * default - with whiskers at the minimum and maximum of all of the data,
-* tukey - with whiskers at `Q1 - 1.5*IQR` and `Q3 + 1.5*IQR` and outliers.
+* tukey - with whiskers at `Q1 - 1.5*IQR` and `Q3 + 1.5*IQR` plus outliers.
 
 #Demo
 [Online demo](https://mwasiluk.github.io/ODC-d3/box-plot)
