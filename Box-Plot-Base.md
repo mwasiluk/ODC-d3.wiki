@@ -39,34 +39,42 @@ Configuration object properties:
     * **guides** - show axis guides, boolean (default: true)
 * **Q1** - Q1 value accessor function, default:
     ```javascript
+
           d => d.values.Q1
     ```
 * **Q2** - Q2 value accessor function, default:
     ```javascript
+
           d => d.values.Q2
     ```
 * **Q3** - Q3 value accessor function, default:
     ```javascript
+
           d => d.values.Q3
     ```
 * **Wl** - low whisker value accessor function, default:
     ```javascript
+
           d => d.values.whiskerLow
     ```
 * **Wh** - High whisker value accessor function, default:
     ```javascript
+
           d => d.values.whiskerHigh
     ```
 * **outliers** - array of outliers accessor function, default:
     ```javascript
+
           d => d.values.outliers
     ```
 * **outlierValue** - single outlier value accessor function, default:
     ```javascript
+
           (d,i)=> d
     ```
 * **outlierLabel** -  single outlier label accessor function, default:
     ```javascript
+
           (d,i)=> d
     ```
     
@@ -111,3 +119,4 @@ var data = [
            
                ]
 ```
+
