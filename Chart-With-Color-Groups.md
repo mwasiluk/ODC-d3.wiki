@@ -13,6 +13,7 @@ Configuration object properties:
   * **key** - object property name or array index with grouping variable, default: 2
   * **value** - grouping value accessor with `this` set to the config object, may be used to override default accessor:
     ```javascript
+
           function(d) { return d[this.groups.key] }
     ```
   * **displayValue** - optional function returning display value (series label) for given group value, or object/array mapping value to display value
