@@ -1,3 +1,6 @@
+A scatterplot matrix is a matrix showing the scatter plots of all pairs of given variables. The scatterplot matrix of _n_ variables _X1, ..., Xn_ is the _n  ×  n_ matrix whose _i,j_ entry contains scatterplot of _Xi_ and  _Xj_.
+
+
 Scatterplot Matrix extends [Chart With Color Groups](Chart With Color Groups) and [ScatterPlot Configuration](Scatterplot)
 
 #Demo
