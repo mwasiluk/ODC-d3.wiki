@@ -1,4 +1,6 @@
-Heatmap extends [Chart](Chart).
+A heat map (or heatmap) is a two-dimensional graphical representation of data where the individual values contained in a matrix are represented as colors.
+
+**Heatmap** extends [Chart](Chart).
 
 #Demo
 [Online demo](https://mwasiluk.github.io/ODC-d3/heatmap)
