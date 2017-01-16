@@ -1,3 +1,5 @@
+A histogram shows history representation of the distribution of numerical data. It is an estimate of the probability distribution of a continuous variable (quantitative variable).
+
 Histogram extends [Chart With Color Groups](Chart With Color Groups).
 
 #Demo

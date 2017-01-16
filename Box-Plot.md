@@ -1,4 +1,7 @@
-Box Plot extends [Box Plot Base](Box Plot Base) with automatic computation of box plot parameters (Q1, Q2, Q3, whiskers and outliers) for given data.
+A box plot is a convenient way of graphically depicting groups of numerical data through their quartiles. 
+Box plots have lines extending vertically from the boxes (whiskers) indicating variability outside the upper and lower quartiles. Outliers are plotted as individual points
+
+**Box Plot** extends [Box Plot Base](Box Plot Base) with automatic computation of box plot parameters (Q1, Q2, Q3, whiskers and outliers) for given data.
 
 Supported types of boxplots:
 * default - with whiskers at the minimum and maximum of all of the data,

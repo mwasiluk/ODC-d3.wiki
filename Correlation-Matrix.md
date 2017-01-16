@@ -1,3 +1,5 @@
+A correlation matrix is a matrix showing the correlations between all pairs of given variables. The correlation matrix of _n_ variables _X1, ..., Xn_ is the _n  ×  n_ matrix whose _i,j_ entry represents correlation of _Xi_ and  _Xj_.
+
 Correlation matrix extends [Chart](Chart).
 
 #Demo
